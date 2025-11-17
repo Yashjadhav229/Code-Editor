@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Signup</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="auth-container">
+<h1>Signup</h1>
+
+<input type="text" id="username" placeholder="Username" required>
+<input type="password" id="password" placeholder="Password" required>
+
+<button id="signupBtn">Signup</button>
+
+<p>Already have an account? <a href="login.html">Login</a></p>
+</div>
+
+<script>
+document.getElementById("signupBtn").addEventListener("click", ()=>{
+    localStorage.setItem("loggedIn", "true");
+    window.location.href = "index.html";
+});
+</script>
+
+</body>
+</html>

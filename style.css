@@ -1,0 +1,53 @@
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:sans-serif;background:linear-gradient(120deg,#ffb6c1,#ff69b4,#ffb6c1);background-size:400% 400%;animation:bgShift 12s ease infinite;color:#fff;}
+@keyframes bgShift{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+
+header{display:flex;justify-content:space-between;align-items:center;padding:1rem;background:#00000055;backdrop-filter:blur(5px);border-bottom:1px solid #ff69b4;}
+h1{color:#ffb6c1;font-size:1.8rem;text-shadow:0 0 5px #ff69b4,0 0 10px #ff69b4;}
+
+.controls select, .controls button{
+padding:0.5rem 1rem;border:none;border-radius:5px;background:#222;color:#fff;
+cursor:pointer;margin-left:0.5rem;transition:0.3s;
+}
+.controls button:hover{
+box-shadow:0 0 10px #ff69b4,0 0 20px #ff69b4;
+transform:scale(1.05);
+}
+
+.editor-container{display:flex;height:calc(100vh - 80px);gap:1px;}
+.editor-panel{flex:0 0 60%;border:2px solid #ff69b4;border-radius:5px;box-shadow:0 0 10px #ff69b4,0 0 20px #ff69b4;}
+.CodeMirror{height:100%!important;font-size:14px;}
+
+.output-panel{
+flex:0 0 40%;padding:1rem;border:2px solid #ff69b4;border-radius:5px;
+overflow-y:auto;display:flex;flex-direction:column;
+box-shadow:0 0 10px #ff69b4,0 0 20px #ff69b4;
+}
+.output-panel h3{
+border-bottom:1px solid #ff69b4;padding-bottom:0.5rem;
+color:#ffb6c1;text-shadow:0 0 5px #ff69b4;
+}
+
+#output{
+flex:1;background:#111;padding:1rem;border-radius:5px;
+font-family:monospace;overflow-y:auto;white-space:pre-wrap;
+}
+
+.auth-container{
+width:350px;margin:100px auto;padding:20px;
+background:#ffffff22;border-radius:10px;text-align:center;
+backdrop-filter:blur(10px);box-shadow:0 0 10px #ff69b4;
+}
+
+.auth-container input{
+width:90%;padding:10px;margin:10px 0;border-radius:5px;border:none;
+}
+
+.auth-container button{
+padding:10px 20px;border:none;border-radius:5px;
+background:#ff69b4;color:#fff;cursor:pointer;
+}
+
+.resources-list{margin:20px;padding:20px;}
+.resources-list li{margin:10px;font-size:20px;}
+.backbtn{color:white;font-size:20px;margin:20px;display:block;}
